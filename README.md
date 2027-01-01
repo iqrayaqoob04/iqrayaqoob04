@@ -127,3 +127,4 @@ My personal portfolio website.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer" alt="" />
 
 </div>
+
