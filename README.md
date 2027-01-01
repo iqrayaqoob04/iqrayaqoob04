@@ -1,159 +1,129 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:7dd3fc&height=200&section=header&text=Hi%20There!%20I'm%20Iqra%20Yaqoob&fontSize=38&fontColor=0b1120&animation=twinkling&fontAlignY=35" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Iqra%20Yaqoob&fontSize=48&fontColor=0f172a&animation=twinkling&desc=BS%20IT%20Student&descSize=18&descAlignY=60" alt="Iqra Yaqoob, BS IT Student" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=CS+Student+%7C+Data+%26+AI+Enthusiast;Python+%7C+SQL+%7C+Machine+Learning;Building+AI-powered+dashboards+%26+apps" alt="Typing SVG" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=iqrayaqoob04&label=Profile%20Views&color=7DD3FC&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/iqrayaqoob04?label=Followers&style=flat&color=7DD3FC" alt="Followers" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Data+Analysis+and+Visualization;Machine+Learning+with+Python;Building+Dashly%2C+an+AI+dashboard+generator;Exploring+Generative+and+Agentic+AI" alt="Typing animation of skills and projects" />
 
 <br/>
+
+<img src="https://komarev.com/ghpvc/?username=iqrayaqoob04&color=7dd3fc&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/iqrayaqoob04?label=Followers&style=flat-square&color=7dd3fc" alt="Followers" />
+
+</div>
 
 ## Who I Am
 
 ```typescript
 const iqra = {
-  title: "CS Student",
-  stack: [
-    "Python", "SQL", "JavaScript", "HTML", "CSS",
-    "React.js", "Next.js", "Tailwind CSS",
-    "Node.js", "Express.js",
-    "MySQL", "PostgreSQL", "MongoDB",
-    "Power BI", "Tableau", "Excel", "Pandas", "NumPy", "Matplotlib", "Scikit-learn",
-    "OpenAI API", "Google Gemini API", "Hugging Face"
-  ],
-  launchedProjects: [
-    "Customer-Segmentation-Dashboard",
-    "work"
-  ],
-  status: "Actively learning & building AI-powered data projects",
+  title: "BS IT Student",
+  stack: {
+    languages: ["Python", "Java", "SQL"],
+    data: ["Pandas", "NumPy", "Statistics", "EDA", "Time Series Analysis"],
+    bi: ["Power BI", "Tableau", "Excel"],
+    ml: ["Scikit-learn", "Keras", "XGBoost", "SHAP", "Fairlearn"],
+    ai: ["Generative AI", "Agentic AI (beginner)"],
+    tools: ["Jupyter Notebook", "Google Colab", "Figma"],
+  },
+  launchedProjects: ["dashly-ai-dashboard", "Portfolio"],
+  status: "Studying BS IT and building data and AI projects",
 };
 ```
 
-<br/>
-
 ## Featured Projects
 
-### 🔹 Customer Segmentation Dashboard
+### Dashly AI Dashboard
 
-An AI-powered customer analytics dashboard that segments customers based on purchasing behavior and visualizes insights using interactive charts.
+<a href="https://github.com/iqrayaqoob04/dashly-ai-dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iqrayaqoob04&repo=dashly-ai-dashboard&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=7dd3fc&icon_color=7dd3fc" alt="dashly-ai-dashboard repository card" />
+</a>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iqrayaqoob04&repo=Customer-Segmentation-Dashboard&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="Customer Segmentation Dashboard" />
-</div>
+A simple AI-powered dashboard generator for CSV and Excel data.
 
 | Layer | Technology |
 |---|---|
 | Language | Python |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Power BI, Tableau |
-| ML | Scikit-learn |
+| Data input | CSV, Excel |
 
-**Links:** [Code](https://github.com/iqrayaqoob04/Customer-Segmentation-Dashboard)
+[Code](https://github.com/iqrayaqoob04/dashly-ai-dashboard)
 
-<br/>
+### Portfolio
 
-### 🔹 Work
+<a href="https://github.com/iqrayaqoob04/Portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iqrayaqoob04&repo=Portfolio&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=7dd3fc&icon_color=7dd3fc" alt="Portfolio repository card" />
+</a>
 
-A collection of personal and freelance projects showcasing Data Analytics, AI, Power BI, Tableau, Python, SQL, and Machine Learning skills.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iqrayaqoob04&repo=work&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="Work repo" />
-</div>
+My personal portfolio website.
 
 | Layer | Technology |
 |---|---|
-| Language | Python, SQL |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Power BI, Tableau, Matplotlib |
-| ML | Scikit-learn |
+| Frontend | HTML |
 
-**Links:** [Code](https://github.com/iqrayaqoob04/work)
-
-<br/>
+[Code](https://github.com/iqrayaqoob04/Portfolio)
 
 ## Tech Stack
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css" />
-<img src="https://img.shields.io/badge/SQL-7DD3FC?style=for-the-badge&logo=postgresql&logoColor=0b1120" />
+<img src="https://skillicons.dev/icons?i=python,java" alt="Python, Java" />
 
-**Frontend**
+![SQL](https://img.shields.io/badge/SQL-7dd3fc?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+**AI, Machine Learning and Data**
 
-**Backend / Infra**
+<img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+![Pandas](https://img.shields.io/badge/Pandas-7dd3fc?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-7dd3fc?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-7dd3fc?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-7dd3fc?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-7dd3fc?style=flat-square)
+![Fairlearn](https://img.shields.io/badge/Fairlearn-7dd3fc?style=flat-square)
+![K-Means](https://img.shields.io/badge/K--Means-7dd3fc?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-7dd3fc?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI_(Beginner)-7dd3fc?style=flat-square)
 
-**Database**
+**Business Intelligence and Office**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+![Power BI](https://img.shields.io/badge/Power_BI-7dd3fc?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-7dd3fc?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-7dd3fc?style=flat-square)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-7dd3fc?style=flat-square)
+![Word](https://img.shields.io/badge/Word-7dd3fc?style=flat-square)
 
-**Data Analytics**
+**Dev and Design Tools**
 
-<img src="https://img.shields.io/badge/Power_BI-7DD3FC?style=for-the-badge&logo=powerbi&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Tableau-7DD3FC?style=for-the-badge&logo=tableau&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Excel-7DD3FC?style=for-the-badge&logo=microsoftexcel&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Pandas-7DD3FC?style=for-the-badge&logo=pandas&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/NumPy-7DD3FC?style=for-the-badge&logo=numpy&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Matplotlib-7DD3FC?style=for-the-badge&logo=plotly&logoColor=0b1120" />
-<img src="https://skillicons.dev/icons?i=sklearn" />
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
 
-**AI / ML**
-
-<img src="https://img.shields.io/badge/OpenAI_API-7DD3FC?style=for-the-badge&logo=openai&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Google_Gemini_API-7DD3FC?style=for-the-badge&logo=googlegemini&logoColor=0b1120" />
-<img src="https://img.shields.io/badge/Hugging_Face-7DD3FC?style=for-the-badge&logo=huggingface&logoColor=0b1120" />
-
-**Cloud**
-
-<img src="https://skillicons.dev/icons?i=vercel" />
-<img src="https://img.shields.io/badge/GitHub_Pages-7DD3FC?style=for-the-badge&logo=github&logoColor=0b1120" />
-
-**Dev Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
-
-<br/>
+![Jupyter](https://img.shields.io/badge/Jupyter-7dd3fc?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-7dd3fc?style=flat-square)
 
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iqrayaqoob04&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="Iqra's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqrayaqoob04&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" height="165"/>
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=iqrayaqoob04&theme=nord&border=7dd3fc&background=0d1117&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=iqrayaqoob04&theme=nord&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iqrayaqoob04&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff&area_color=7dd3fc&bg_color=0d1117" alt="Contribution Graph" />
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=iqrayaqoob04&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=7dd3fc&icon_color=7dd3fc" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqrayaqoob04&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=7dd3fc" alt="Top languages" />
 
 <br/>
 
-## Connect With Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/iqra-yaqoob-3462843a8">
-    <img src="https://img.shields.io/badge/LinkedIn-7DD3FC?style=for-the-badge&logo=linkedin&logoColor=0b1120" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:bsf25005601@ue.edu.pk">
-    <img src="https://img.shields.io/badge/Email-7DD3FC?style=for-the-badge&logo=gmail&logoColor=0b1120" alt="Email"/>
-  </a>
-</div>
+<img src="https://streak-stats.demolab.com?user=iqrayaqoob04&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=7dd3fc&sideNums=7dd3fc&currStreakNum=7dd3fc&dates=7dd3fc" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:7dd3fc&height=120&section=footer" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=iqrayaqoob04&theme=nord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iqrayaqoob04&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=ffffff&title_color=7dd3fc&border_color=7dd3fc&area=true&area_color=7dd3fc" alt="Contribution activity graph" />
+
+</div>
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/iqrayaqoob04"><img src="https://img.shields.io/badge/GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a" alt="GitHub" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer" alt="" />
+
+</div>
