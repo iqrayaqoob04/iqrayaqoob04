@@ -19,14 +19,16 @@
 const iqra = {
   title: "CS Student",
   stack: [
-    "Python", "SQL", "JavaScript", "HTML", "CSS",
+    "Python", "SQL", "Java", "JavaScript", "HTML", "CSS",
     "React.js", "Next.js", "Tailwind CSS",
     "Node.js", "Express.js",
     "MySQL", "PostgreSQL", "MongoDB",
-    "Power BI", "Tableau", "Excel", "Pandas", "NumPy", "Matplotlib", "Scikit-learn",
+    "Power BI", "Tableau", "Excel", "Pandas", "NumPy", "Matplotlib",
+    "Scikit-learn", "Keras", "XGBoost", "SHAP", "Fairlearn", "K-Means",
     "OpenAI API", "Google Gemini API", "Hugging Face"
   ],
   launchedProjects: [
+    "telco-customer-churn-ai",
     "Customer-Segmentation-Dashboard",
     "work"
   ],
@@ -37,6 +39,25 @@ const iqra = {
 <br/>
 
 ## Featured Projects
+
+### 🔹 Telco Customer Churn Prediction
+
+An end-to-end churn prediction project on the Telco Customer Churn dataset, comparing Logistic Regression, Random Forest, and XGBoost (best: Logistic Regression with ROC-AUC 0.8384), with SHAP explainability and a Fairlearn fairness check.
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=iqrayaqoob04&repo=telco-customer-churn-ai&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&bg_color=0d1117" alt="Telco Customer Churn" />
+</div>
+
+| Layer | Technology |
+|---|---|
+| Language | Python |
+| ML | Scikit-learn, XGBoost |
+| Explainability | SHAP |
+| Fairness | Fairlearn |
+
+**Links:** [Code](https://github.com/iqrayaqoob04/telco-customer-churn-ai)
+
+<br/>
 
 ### 🔹 Customer Segmentation Dashboard
 
@@ -80,7 +101,7 @@ A collection of personal and freelance projects showcasing Data Analytics, AI, P
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css" />
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css" />
 <img src="https://img.shields.io/badge/SQL-7DD3FC?style=for-the-badge&logo=postgresql&logoColor=0b1120" />
 
 **Frontend**
@@ -103,7 +124,14 @@ A collection of personal and freelance projects showcasing Data Analytics, AI, P
 <img src="https://img.shields.io/badge/Pandas-7DD3FC?style=for-the-badge&logo=pandas&logoColor=0b1120" />
 <img src="https://img.shields.io/badge/NumPy-7DD3FC?style=for-the-badge&logo=numpy&logoColor=0b1120" />
 <img src="https://img.shields.io/badge/Matplotlib-7DD3FC?style=for-the-badge&logo=plotly&logoColor=0b1120" />
+
+**Machine Learning**
+
 <img src="https://skillicons.dev/icons?i=sklearn" />
+<img src="https://img.shields.io/badge/Keras-7DD3FC?style=for-the-badge&logo=keras&logoColor=0b1120" />
+<img src="https://img.shields.io/badge/XGBoost-7DD3FC?style=for-the-badge&logoColor=0b1120" />
+<img src="https://img.shields.io/badge/SHAP-7DD3FC?style=for-the-badge&logoColor=0b1120" />
+<img src="https://img.shields.io/badge/Fairlearn-7DD3FC?style=for-the-badge&logoColor=0b1120" />
 
 **AI / ML**
 
@@ -157,6 +185,7 @@ A collection of personal and freelance projects showcasing Data Analytics, AI, P
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:7dd3fc&height=120&section=footer" width="100%"/>
+
 
 
 
